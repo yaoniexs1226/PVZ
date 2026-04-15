@@ -1,0 +1,21 @@
+# Visual Studio / MSBuild 产物
+/.vs/
+/x64/
+/Debug/
+/Release/
+/PVZ_Game/x64/
+*.vcxproj.user
+*.vcxproj.filters
+*.sln.docstates
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.tlog
+*.lastbuildstate
+*.recipe
+
+# 系统/缓存文件
+Thumbs.db
+.DS_Store
+*.log
